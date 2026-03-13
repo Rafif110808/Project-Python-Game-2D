@@ -14,7 +14,7 @@ ENEMY_BULLET = 'enemybullet.png'
 UFO_BULLET = 'enemybullet.png'
 
 
-''' SOUND EFFECT'''
+''' SOUND '''
 
 laser_sound = pygame.mixer.Sound('laser.wav')
 explosion_sound = pygame.mixer.Sound('low_expl.wav')
